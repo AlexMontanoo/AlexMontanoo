@@ -37,6 +37,7 @@ I've spent ~3 years at **Tata Consultancy Services** keeping hybrid (on-prem + c
 - AWS Certified Solutions Architect – Associate
 - AWS Certified Cloud Practitioner
 - AWS Certified AI Practitioner
+- Claude Certified Associate – Foundations (CCAO-F) · Anthropic
 
 ## 🔗 Connect with me
 
