@@ -1,19 +1,44 @@
-# DataScience / Machine Learning Projects
+# Hi, I'm Alex Montaño 👋
 
-Hello, I'm Alex, a passionate Data Scientist specializing in data science, machine learning, data cleaning, and predictive modeling.
+**Infrastructure / NOC Engineer → DevOps & Cloud** · Querétaro, Mexico 🇲🇽
 
-- **Extracting, cleaning, and analyzing data** using SQL and Python to derive actionable insights.
-- **Developing and deploying predictive models** using machine learning techniques for forecasting and classification tasks.
-- **Conducting exploratory data analysis (EDA)** to uncover patterns, trends, and correlations in complex datasets.
-- **Performing advanced data manipulation, aggregation, and reporting** with tools like Google Sheets and Excel.
+I've spent ~3 years at **Tata Consultancy Services** keeping hybrid (on-prem + cloud) infrastructure healthy: monitoring servers and networks, handling incidents, and working with Linux every day. Now I'm moving into **DevOps / Cloud Engineering**, building real projects that automate the path from code to running container.
+
+- 🔭 Currently building **[task-api](https://github.com/AlexMontanoo/task-api)**: a Flask REST API with pytest tests, Docker, a bash healthcheck and a GitHub Actions pipeline that publishes the image to Docker Hub only from `main`
+- 🌱 Learning next: **Terraform** and **Kubernetes**
+- ☁️ AWS certified (Solutions Architect – Associate)
+- 💬 Spanish (native) · English (advanced)
+
+## 🛠️ What I work with
+
+| Area | Tools |
+|---|---|
+| **OS & scripting** | Linux (Ubuntu, CentOS), Bash, systemd, Python |
+| **Version control** | Git, GitHub (branches, Pull Requests, conflict resolution) |
+| **Containers** | Docker, Docker Hub |
+| **CI/CD** | GitHub Actions (multi-job pipelines, secrets, triggers, badges) |
+| **Testing** | pytest |
+| **Cloud** | AWS, Azure (VMs, VNets, NSGs, Monitor, Entra ID), GCP |
+| **Monitoring** | SolarWinds, Grafana |
+| **Networking & security** | FortiGate, Aruba, Cisco, DNS/DHCP |
+| **Learning** | Terraform, Kubernetes |
 
 ## 📂 Projects
-Welcome to my portfolio, where I showcase my Data Science projects.
 
-## 🧰 Tools
-- **Language:** Python, SQL
-- **Database:** PostgreSQL, MySQL
-- **Visualization:** Matplotlib, Seaborn, Plotly
+| Project | What it shows |
+|---|---|
+| [**task-api**](https://github.com/AlexMontanoo/task-api) | End-to-end DevOps flow: API → tests → Docker image → CI/CD pipeline → Docker Hub |
+| **cicd-lab** | GitHub Actions practice: build/run containers in CI, secrets, push to Docker Hub, publish only from `main` |
+| **Flask status API** | Dockerized API with `/health` and `/info` endpoints, developed with a branch/PR workflow |
+| **Python CLI tool** | Git/GitHub practice: branches, Pull Requests, merges and a real conflict resolution |
 
-## 🔗 Connect with Me
-[LinkedIn](https://www.linkedin.com/in/alexmontanomogica)
+## 📜 Certifications
+
+- AWS Certified Solutions Architect – Associate
+- AWS Certified Cloud Practitioner
+- AWS Certified AI Practitioner
+
+## 🔗 Connect with me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alexmontanomogica)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AlexMontanoo)
